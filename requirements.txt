@@ -1,0 +1,7 @@
+deepagents==0.7.53
+langgraph==1.3.5
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-anthropic==1.9.1
+langsmith==0.18.0
+pytest==9.2.0

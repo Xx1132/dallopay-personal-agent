@@ -1,0 +1,12 @@
+{
+  "profile_id": "profile_b",
+  "display_name": "Mina",
+  "persona": "Growth-stage freelancer. Gives long-term clients a week of slack, has a small promo budget, settles on Solana.",
+  "monthly_revenue_target": 12000,
+  "grace_days": 7,
+  "marketing_budget_usd": 500,
+  "preferred_chain": "solana",
+  "preferred_asset": "USDC",
+  "tone": "formal",
+  "draft_languages": ["en", "ko"]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "arrival_id": "arr_10",
+    "event_id": "evt_harbor_overdue_1219",
+    "received_at": "2026-12-19T09:05:00+09:00",
+    "source": "ledger_scanner",
+    "kind": "overdue_check",
+    "thread_key": "invoice:INV-2026-041:reminder",
+    "from": "system@guardian.local",
+    "client_id": "cl_harbor",
+    "subject": "Retainer INV-2026-041 is past due",
+    "body": "Next-day scan: INV-2026-041 still has no matching payment.",
+    "data": {"invoice_id": "INV-2026-041"},
+    "scenario": "Follow-up after the user REJECTED yesterday's reminder -> SILENT (PREVIOUSLY_REJECTED), no new notification"
+  }
+]

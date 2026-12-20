@@ -1,0 +1,12 @@
+{
+  "profile_id": "profile_a",
+  "display_name": "Mina",
+  "persona": "Bootstrapped solo designer. Cash flow first, zero ad spend, chases late payments early.",
+  "monthly_revenue_target": 8000,
+  "grace_days": 3,
+  "marketing_budget_usd": 0,
+  "preferred_chain": "base",
+  "preferred_asset": "USDC",
+  "tone": "friendly",
+  "draft_languages": ["en", "ko"]
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dallopay-personal-agent"
+version = "0.1.0"
+description = "DalloPay Settlement Guardian: a LangChain Deep Agents personal agent that acts only on settlement events worth acting on"
+requires-python = ">=3.11"
+dependencies = [
+  "deepagents==0.7.53",
+  "langgraph==1.3.5",
+  "langchain==1.7.0",
+  "langchain-core==1.9.5",
+  "langchain-anthropic==1.9.1",
+  "langsmith==0.18.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.setuptools]
+packages = ["guardian"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]

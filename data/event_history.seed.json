@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "event_id": "evt_pixelboost_1205",
+      "thread_key": "proposal:pixelboost:ad-package",
+      "status": "rejected",
+      "outcome": "ACT",
+      "action": "REVIEW_PROMO",
+      "decided_at": "2026-12-05T10:12:00+09:00",
+      "note": "User rejected the review draft: not interested in Pixelboost's paid ad package."
+    },
+    {
+      "event_id": "evt_harbor_inv_1201",
+      "thread_key": "invoice:INV-2026-041:issue",
+      "status": "approved",
+      "outcome": "ACT",
+      "action": "DRAFT_INVOICE",
+      "decided_at": "2026-12-01T09:05:00+09:00",
+      "note": "Retainer invoice for December approved and sent manually by the user."
+    }
+  ]
+}

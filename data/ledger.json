@@ -1,0 +1,100 @@
+{
+  "owner": "Mina Park — solo brand & product design studio (sample data, not a real person)",
+  "currency": "USD",
+  "settlement_asset": "USDC",
+  "clients": [
+    {
+      "client_id": "cl_northwind",
+      "name": "Northwind Labs",
+      "contact_name": "Jordan Lee",
+      "contact_email": "ap@northwind.example",
+      "status": "active",
+      "agreements": [
+        {
+          "ref": "SOW-2026-11",
+          "title": "Checkout redesign",
+          "milestones": [
+            {"id": "M1", "title": "Research & wireframes", "amount_usd": 1600, "invoice_id": "INV-2026-036"},
+            {"id": "M2", "title": "High-fidelity UI & handoff", "amount_usd": 2400, "invoice_id": null}
+          ]
+        }
+      ]
+    },
+    {
+      "client_id": "cl_harbor",
+      "name": "Harbor & Co",
+      "contact_name": "Sam Ortiz",
+      "contact_email": "finance@harbor.example",
+      "status": "active",
+      "retainer": {"amount_usd": 1500, "billing_day": 1, "net_days": 14}
+    },
+    {
+      "client_id": "cl_lumen",
+      "name": "Lumen Studio",
+      "contact_name": "Ari Kim",
+      "contact_email": "ops@lumen.example",
+      "status": "active"
+    },
+    {
+      "client_id": "cl_quill",
+      "name": "Quill Media",
+      "contact_name": "Dana Cho",
+      "contact_email": "pay@quill.example",
+      "status": "active"
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_id": "INV-2026-036",
+      "client_id": "cl_northwind",
+      "kind": "milestone",
+      "reference": "SOW-2026-11/M1",
+      "amount_usd": 1600,
+      "issued_at": "2026-11-20",
+      "due_date": "2026-12-04",
+      "status": "paid",
+      "paid_usd": 1600,
+      "paid_at": "2026-12-03",
+      "rail": {"chain": "base", "asset": "USDC"}
+    },
+    {
+      "invoice_id": "INV-2026-038",
+      "client_id": "cl_lumen",
+      "kind": "project",
+      "reference": "Logo refresh",
+      "amount_usd": 800,
+      "issued_at": "2026-12-01",
+      "due_date": "2026-12-15",
+      "status": "paid",
+      "paid_usd": 800,
+      "paid_at": "2026-12-10",
+      "rail": {"chain": "base", "asset": "USDC"}
+    },
+    {
+      "invoice_id": "INV-2026-041",
+      "client_id": "cl_harbor",
+      "kind": "retainer",
+      "reference": "Retainer 2026-12",
+      "amount_usd": 1500,
+      "issued_at": "2026-12-01",
+      "due_date": "2026-12-15",
+      "status": "overdue",
+      "paid_usd": 0,
+      "paid_at": null,
+      "rail": {"chain": "base", "asset": "USDC"}
+    },
+    {
+      "invoice_id": "INV-2026-043",
+      "client_id": "cl_quill",
+      "kind": "project",
+      "reference": "Podcast cover art pack",
+      "amount_usd": 500,
+      "issued_at": "2026-12-08",
+      "due_date": "2026-12-22",
+      "status": "pending",
+      "paid_usd": 0,
+      "paid_at": null,
+      "rail": {"chain": "base", "asset": "USDC"}
+    }
+  ]
+}
